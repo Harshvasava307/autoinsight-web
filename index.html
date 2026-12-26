@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoInsight AI | Automated Data Analysis Platform</title>
+    <meta
+      name="description"
+      content="Explore AutoInsight AI, a Python-based desktop application designed to simplify data analysis through automation, relational data support, and machine learning."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AutoInsight AI | Automated Data Analysis Platform" />
+    <meta
+      property="og:description"
+      content="Explore AutoInsight AI, a Python-based desktop application designed to simplify data analysis through automation, relational data support, and machine learning."
+    />
+    <meta property="og:image" content="assets/images/og-preview.svg" />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/config.js"></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand-link" aria-label="AutoInsight AI Home">
+          <img src="assets/icons/favicon.svg" alt="" width="32" height="32" />
+          <span>AutoInsight <span class="brand-ai">AI</span></span>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+            <li><a href="features.html" class="nav-link">Features</a></li>
+            <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+            <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+            <li><a href="documentation.html" class="nav-link">Documentation</a></li>
+            <li><a href="roadmap.html" class="nav-link">Roadmap</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="https://github.com/your-username/AutoInsightAI"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-dark btn-sm desktop-github"
+            data-github-link
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+          >
+            <svg data-icon-open width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg data-icon-close width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="how-it-works.html" class="nav-link">How It Works</a>
+        <a href="architecture.html" class="nav-link">Architecture</a>
+        <a href="documentation.html" class="nav-link">Documentation</a>
+        <a href="roadmap.html" class="nav-link">Roadmap</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div style="margin-top: 12px;">
+          <a
+            href="https://github.com/your-username/AutoInsightAI"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-dark btn-md"
+            style="width: 100%;"
+            data-github-link
+          >
+            View on GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Section 2: Hero -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Python Desktop Analytics · v1.0.0</span>
+            <h1 class="hero-title">
+              Turn Your Data Into <span class="hero-title-accent">Actionable Intelligence.</span>
+            </h1>
+            <p class="hero-desc">
+              AutoInsight AI is an intelligent desktop application designed to simplify data
+              analysis by automating the journey from raw datasets to meaningful insights.
+            </p>
+            <div class="hero-cta-row">
+              <a href="features.html" class="btn btn-primary btn-lg">
+                Explore Features
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a
+                href="https://github.com/your-username/AutoInsightAI"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-lg"
+                data-github-link
+              >
+                View on GitHub
+              </a>
+            </div>
+            <div class="hero-meta-list">
+              <span class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Offline-first Python desktop app
+              </span>
+              <span class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Relational &amp; denormalized support
+              </span>
+              <span class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Independent open project
+              </span>
+            </div>
+          </div>
+
+          <figure class="hero-visual-card" style="margin: 0;">
+            <img
+              src="assets/illustrations/hero-workspace.svg"
+              alt="Conceptual analytics interface illustration showing workspace tabs, KPI summary cards, distribution chart, and automated pipeline checks"
+              width="560"
+              height="390"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Section 3: Problem Statement -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">The Challenge</span>
+            <h2 class="section-title">Data Analysis Shouldn't Start With Hours of Manual Work.</h2>
+            <p class="section-lead">
+              Before any decision can be made from raw CSV exports or multi-sheet spreadsheets,
+              analysts and developers spend disproportionate time profiling schemas, writing
+              boilerplate checks, and formatting outputs. AutoInsight AI automates this repeatable
+              pipeline inside a local desktop workspace.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="icon-box" style="margin-bottom: 14px;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Understanding Unfamiliar Datasets</h3>
+              <p style="font-size: 0.93rem;">Manually inspecting column types, missingness, duplicates, and value ranges slows down every new analytical task.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon-box" style="margin-bottom: 14px;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Working With Related Tables</h3>
+              <p style="font-size: 0.93rem;">Multi-sheet workbooks and exported CSV tables require careful key inspection before columns can be meaningfully compared.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon-box" style="margin-bottom: 14px;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Preparing &amp; Cleaning Data</h3>
+              <p style="font-size: 0.93rem;">Handling missing values, date parsing, categorical encoding, and scaling for modeling is error-prone when repeated manually.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon-box" style="margin-bottom: 14px;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>
+              </div>
+              <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Identifying Useful Patterns</h3>
+              <p style="font-size: 0.93rem;">Checking correlations, outliers, seasonality, and group differences across dozens of columns takes significant manual scripting.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon-box" style="margin-bottom: 14px;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+              </div>
+              <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Selecting Analytical Approaches</h3>
+              <p style="font-size: 0.93rem;">Deciding which summary statistics, visualizations, or regression and classification baselines fit a dataset requires domain setup.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon-box" style="margin-bottom: 14px;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+              </div>
+              <h3 style="font-size: 1.05rem; margin-bottom: 8px;">Repeating Similar Workflows</h3>
+              <p style="font-size: 0.93rem;">Rebuilding charts, summary tables, and executive PDF/Excel deliverables for every recurring file consumes hours.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Product Introduction -->
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Product Overview</span>
+            <h2 class="section-title">Introducing AutoInsight AI</h2>
+            <p class="section-lead">
+              Built in Python on top of PySide6, pandas, Plotly, and scikit-learn, AutoInsight AI
+              brings automated profiling, statistical engines, interactive dashboards, predictive ML
+              experimentation, and PDF/Excel reporting into one offline-first desktop window.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                <div class="icon-box" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                </div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <h3 style="font-size: 1.25rem; margin-bottom: 10px;">Relational Data Analysis</h3>
+              <p style="margin-bottom: 12px; font-size: 0.95rem;">
+                Import multiple CSV files or multi-worksheet Excel workbooks together. AutoInsight AI
+                infers primary-key candidates and compares same-named columns across datasets to
+                surface overlap and cardinality hints.
+              </p>
+              <p style="font-size: 0.86rem; color: var(--text-muted);">
+                Note: Relationship suggestions assist validation and are not automatic joins; full
+                multi-table query planning is tracked on the roadmap.
+              </p>
+            </article>
+
+            <article class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                <div class="icon-box icon-box-violet" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                </div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <h3 style="font-size: 1.25rem; margin-bottom: 10px;">Denormalized Data Analysis</h3>
+              <p style="margin-bottom: 12px; font-size: 0.95rem;">
+                Analyze single flat tables directly through the full automated pipeline—from memory
+                optimization and schema inference to descriptive statistics, outlier detection,
+                Plotly dashboards, ML baselines, and executive reports.
+              </p>
+              <p style="font-size: 0.86rem; color: var(--text-muted);">
+                Designed for exported CRM tables, sales logs, operational ledgers, and research CSVs.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Core Capabilities -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header section-header-split">
+            <div style="max-width: 680px;">
+              <span class="eyebrow">Capabilities</span>
+              <h2 class="section-title">Eight Core Analytical Pillars</h2>
+              <p class="section-lead">
+                Each capability maps directly to verified modules in AutoInsight AI v1.0.0. Planned
+                enhancements are tracked transparently on the
+                <a href="features.html" style="color: var(--accent-primary); font-weight: 600;">Features page</a>.
+              </p>
+            </div>
+            <a href="features.html" class="btn btn-secondary">All Features &amp; Statuses</a>
+          </div>
+
+          <div class="grid-4">
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Dataset Import</h3>
+                <p style="font-size:0.93rem;">Load CSV files and multi-sheet Excel workbooks (.xlsx, .xls) into isolated dataset tabs.</p>
+              </div>
+              <div><span class="module-tag">core/data_loader.py</span></div>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box icon-box-cyan" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Data Structure Understanding</h3>
+                <p style="font-size:0.93rem;">Infer logical types, semantic roles, primary-key candidates, dataset categories, and candidate join keys.</p>
+              </div>
+              <div><span class="module-tag">core/schema_detector.py</span></div>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box icon-box-violet" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Data Quality Assessment</h3>
+                <p style="font-size:0.93rem;">Profile dimensions, memory footprint, missing values, duplicates, unique counts, and quartiles.</p>
+              </div>
+              <div><span class="module-tag">core/data_profiler.py</span></div>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Data Preparation</h3>
+                <p style="font-size:0.93rem;">Leakage-free ML preprocessing and integer memory downcasting. Interactive GUI cleaning is planned.</p>
+              </div>
+              <div><span class="module-tag">engines/ml_preprocessor.py</span></div>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box icon-box-cyan" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Automated Analysis</h3>
+                <p style="font-size:0.93rem;">Unified statistical, aggregation, distribution, IQR/Z-score outlier, correlation, and pivot engines.</p>
+              </div>
+              <div><span class="module-tag">engines/analysis_engine.py</span></div>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box icon-box-violet" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Machine Learning Integration</h3>
+                <p style="font-size:0.93rem;">Opportunity detection and automated training for regression, classification, and clustering with validation.</p>
+              </div>
+              <div><span class="module-tag">engines/ml_pipeline.py</span></div>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Insight Generation</h3>
+                <p style="font-size:0.93rem;">Evidence-grounded anomaly alerts, prioritized insights, and natural-language dataset Q&amp;A.</p>
+              </div>
+              <div><span class="module-tag">engines/insights_engine.py</span></div>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card-top">
+                <div class="icon-box icon-box-cyan" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+                <span class="status-badge status-available"><span class="status-dot" aria-hidden="true"></span>Available</span>
+              </div>
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Analytical Reporting</h3>
+                <p style="font-size:0.93rem;">One-click branded PDF reports, multi-sheet Excel BI workbooks, and offline Plotly HTML dashboards.</p>
+              </div>
+              <div><span class="module-tag">reporting/report_builder.py</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: How It Works -->
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="eyebrow">Workflow</span>
+            <h2 class="section-title">From Raw Dataset to Grounded Insights</h2>
+            <p class="section-lead">
+              Select any stage below to inspect how data moves through AutoInsight AI&apos;s
+              configurable desktop pipeline.
+            </p>
+          </div>
+
+          <div id="workflow-widget"></div>
+
+          <div style="text-align: center; margin-top: 28px;">
+            <a href="how-it-works.html" class="btn btn-secondary">Explore Detailed Workflow</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Supported Data Types -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Data Formats</span>
+            <h2 class="section-title">Built for Both Relational &amp; Flat Tables</h2>
+            <p class="section-lead">
+              Whether your data spans multiple Excel worksheets or arrives as a single wide CSV,
+              AutoInsight AI adapts its profiling and analytical checks accordingly.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card" style="display:grid;gap:18px;">
+              <div>
+                <h3 style="font-size: 1.25rem; margin-bottom: 8px;">Relational Data</h3>
+                <p style="font-size: 0.94rem;">
+                  Data distributed across connected tables (such as Orders, Customers, and Products).
+                  AutoInsight AI imports each sheet independently and flags key overlap and
+                  cardinality candidates across shared column names.
+                </p>
+              </div>
+              <div class="diagram-frame">
+                <img
+                  src="assets/illustrations/relational-data.svg"
+                  alt="Diagram of Orders and Customers relational tables connected by candidate key overlap on customer_id"
+                  width="380"
+                  height="156"
+                />
+              </div>
+            </article>
+
+            <article class="card" style="display:grid;gap:18px;">
+              <div>
+                <h3 style="font-size: 1.25rem; margin-bottom: 8px;">Denormalized Data</h3>
+                <p style="font-size: 0.94rem;">
+                  Data consolidated into a single flat table with attributes side by side. Ready
+                  immediately for automated statistical summaries, outlier inspection, ML modeling,
+                  and one-click executive reporting.
+                </p>
+              </div>
+              <div class="diagram-frame">
+                <img
+                  src="assets/illustrations/denormalized-data.svg"
+                  alt="Diagram of a single flat denormalized analytical table containing order_id, customer, category, and revenue"
+                  width="380"
+                  height="156"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Technology Foundation -->
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Technology Stack</span>
+            <h2 class="section-title">Verified Python Technology Foundation</h2>
+            <p class="section-lead">
+              Every library listed below is verified directly from AutoInsight AI&apos;s
+              <code>requirements.txt</code>, <code>requirements-dev.txt</code>, and source modules.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <div class="card">
+              <div style="font-size:11.5px;font-weight:700;color:var(--accent-primary);text-transform:uppercase;margin-bottom:6px;">Core Language</div>
+              <h3 style="font-size:1.05rem;margin-bottom:6px;">Python 3.10+</h3>
+              <p style="font-size:0.9rem;margin-bottom:10px;">Primary runtime powering all core processing, analytical, ML, and desktop modules.</p>
+              <span class="module-tag">Verified in README.md</span>
+            </div>
+            <div class="card">
+              <div style="font-size:11.5px;font-weight:700;color:var(--accent-primary);text-transform:uppercase;margin-bottom:6px;">Desktop UI &amp; WebView</div>
+              <h3 style="font-size:1.05rem;margin-bottom:6px;">PySide6 (&gt;=6.7)</h3>
+              <p style="font-size:0.9rem;margin-bottom:10px;">Native Qt widgets, QThread background workers, and embedded QWebEngineView.</p>
+              <span class="module-tag">Verified in requirements.txt</span>
+            </div>
+            <div class="card">
+              <div style="font-size:11.5px;font-weight:700;color:var(--accent-primary);text-transform:uppercase;margin-bottom:6px;">Data Processing</div>
+              <h3 style="font-size:1.05rem;margin-bottom:6px;">pandas (&gt;=2.2) &amp; NumPy (&gt;=1.26)</h3>
+              <p style="font-size:0.9rem;margin-bottom:10px;">In-memory tabular DataFrames, memory downcasting, and vectorized numeric computing.</p>
+              <span class="module-tag">Verified in requirements.txt</span>
+            </div>
+            <div class="card">
+              <div style="font-size:11.5px;font-weight:700;color:var(--accent-primary);text-transform:uppercase;margin-bottom:6px;">Statistical Computing</div>
+              <h3 style="font-size:1.05rem;margin-bottom:6px;">SciPy (&gt;=1.13)</h3>
+              <p style="font-size:0.9rem;margin-bottom:10px;">Correlation p-values, distribution metrics, and statistical computations.</p>
+              <span class="module-tag">Verified in requirements.txt</span>
+            </div>
+            <div class="card">
+              <div style="font-size:11.5px;font-weight:700;color:var(--accent-primary);text-transform:uppercase;margin-bottom:6px;">Machine Learning</div>
+              <h3 style="font-size:1.05rem;margin-bottom:6px;">scikit-learn (&gt;=1.5)</h3>
+              <p style="font-size:0.9rem;margin-bottom:10px;">ColumnTransformer preprocessing, regression, classification, clustering, and evaluation.</p>
+              <span class="module-tag">Verified in requirements.txt</span>
+            </div>
+            <div class="card">
+              <div style="font-size:11.5px;font-weight:700;color:var(--accent-primary);text-transform:uppercase;margin-bottom:6px;">Visualization &amp; Reporting</div>
+              <h3 style="font-size:1.05rem;margin-bottom:6px;">Plotly, ReportLab &amp; OpenPyXL</h3>
+              <p style="font-size:0.9rem;margin-bottom:10px;">Offline HTML dashboards, branded executive PDFs, and multi-sheet Excel BI workbooks.</p>
+              <span class="module-tag">Verified in requirements.txt</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 9: Development Progress -->
+      <section class="section">
+        <div class="container">
+          <div class="card card-subtle">
+            <div class="grid-2" style="align-items:center;">
+              <div>
+                <span class="eyebrow">Development Status</span>
+                <h2 class="section-title" style="margin-bottom:12px;">Phases 1–8 Implemented for Desktop v1.0.0</h2>
+                <p style="margin-bottom:20px;font-size:0.98rem;">
+                  Source inspection confirms all 8 core development phases—from CSV/Excel ingestion
+                  through statistical engines, Plotly dashboards, scikit-learn ML, PDF/Excel
+                  reporting, AI Insights/Q&amp;A, and Windows packaging—are implemented, alongside
+                  ongoing post-v1.0 integration and planned relational join expansion.
+                </p>
+                <a href="roadmap.html" class="btn btn-primary">View Full Development Roadmap</a>
+              </div>
+
+              <div class="grid-2" style="gap:14px;">
+                <div class="card" style="padding:18px;">
+                  <div style="font-size:12px;color:var(--text-muted);font-weight:600;">Completed Phases</div>
+                  <div data-roadmap-completed style="font-size:2rem;font-weight:800;color:#047857;">8</div>
+                  <div style="font-size:0.82rem;color:var(--text-muted);">Verified in codebase</div>
+                </div>
+                <div class="card" style="padding:18px;">
+                  <div style="font-size:12px;color:var(--text-muted);font-weight:600;">In Progress</div>
+                  <div data-roadmap-inprogress style="font-size:2rem;font-weight:800;color:#1d4ed8;">1</div>
+                  <div style="font-size:0.82rem;color:var(--text-muted);">UI history &amp; joins</div>
+                </div>
+                <div class="card" style="padding:18px;">
+                  <div style="font-size:12px;color:var(--text-muted);font-weight:600;">Planned Stages</div>
+                  <div data-roadmap-planned style="font-size:2rem;font-weight:800;color:#6d28d9;">1</div>
+                  <div style="font-size:0.82rem;color:var(--text-muted);">Cleaning &amp; SQL connectors</div>
+                </div>
+                <div class="card" style="padding:18px;">
+                  <div style="font-size:12px;color:var(--text-muted);font-weight:600;">Tracked Progress</div>
+                  <div data-roadmap-percentage style="font-size:2rem;font-weight:800;color:#0f172a;">80%</div>
+                  <div style="font-size:0.82rem;color:var(--text-muted);">Of tracked milestones</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 10: GitHub CTA -->
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="card cta-card">
+            <h2 class="section-title" style="margin-bottom:12px;">Explore the Project. Build With Us.</h2>
+            <p class="section-lead" style="max-width:620px;margin:0 auto 26px;">
+              Discover the development journey of AutoInsight AI, explore its source code, and
+              follow its evolution.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+              <a
+                href="https://github.com/your-username/AutoInsightAI"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-dark btn-lg"
+                data-github-link
+              >
+                Explore GitHub
+              </a>
+              <a href="documentation.html" class="btn btn-secondary btn-lg">Read Documentation</a>
+            </div>
+            <p data-github-placeholder-note style="margin-top:14px;font-size:0.82rem;color:var(--text-muted);">
+              Repository URL is currently a placeholder — update <code>githubUrl</code> in
+              <code>js/config.js</code> before publishing.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="brand-link" style="margin-bottom:12px;">
+              <img src="assets/icons/favicon.svg" alt="" width="28" height="28" />
+              <span>AutoInsight <span class="brand-ai">AI</span></span>
+            </a>
+            <p style="font-size:0.92rem;max-width:340px;margin-bottom:12px;">
+              A Python-based desktop application designed to simplify data analysis through
+              automation, relational data support, and machine learning.
+            </p>
+            <p style="font-size:0.82rem;color:var(--text-muted);max-width:340px;">
+              Independent software project. Documented capabilities reflect verified modules in
+              the codebase; planned capabilities are explicitly marked.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Platform</h3>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="how-it-works.html">How It Works</a></li>
+              <li><a href="architecture.html">Architecture</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Resources</h3>
+            <ul class="footer-list">
+              <li><a href="documentation.html">Documentation</a></li>
+              <li><a href="roadmap.html">Development Roadmap</a></li>
+              <li><a href="about.html">About Project</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Source &amp; Community</h3>
+            <ul class="footer-list">
+              <li>
+                <a href="https://github.com/your-username/AutoInsightAI" target="_blank" rel="noopener noreferrer" data-github-link>
+                  GitHub Repository
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/your-username/AutoInsightAI/issues" target="_blank" rel="noopener noreferrer" data-contact-link>
+                  Issues &amp; Feedback
+                </a>
+              </li>
+              <li data-github-placeholder-note style="font-size:0.8rem;">
+                Configure URLs in <code>js/config.js</code>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span data-current-year>2026</span> AutoInsight AI · Independent Software Project (v1.0.0)</span>
+          <span>Built with Python, PySide6, pandas, Plotly &amp; scikit-learn</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

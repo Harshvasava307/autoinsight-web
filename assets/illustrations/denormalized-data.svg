@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" fill="none">
+  <rect x="12" y="16" width="356" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="12" y="16" width="356" height="30" rx="10" fill="#F5F3FF"/>
+  <text x="26" y="35" fill="#6D28D9" font-size="12" font-weight="700" font-family="Inter, sans-serif">Single Flat Analytical Table (.csv / Single Sheet)</text>
+
+  <rect x="24" y="56" width="80" height="20" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="32" y="70" fill="#0F172A" font-size="10" font-family="monospace">order_id</text>
+
+  <rect x="110" y="56" width="80" height="20" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="118" y="70" fill="#0F172A" font-size="10" font-family="monospace">customer</text>
+
+  <rect x="196" y="56" width="80" height="20" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="204" y="70" fill="#0F172A" font-size="10" font-family="monospace">category</text>
+
+  <rect x="282" y="56" width="74" height="20" rx="4" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="290" y="70" fill="#1D4ED8" font-size="10" font-family="monospace">revenue</text>
+
+  <rect x="24" y="84" width="332" height="18" rx="4" fill="#F8FAFC"/>
+  <rect x="24" y="108" width="332" height="18" rx="4" fill="#F1F5F9"/>
+  <text x="32" y="97" fill="#64748B" font-size="10" font-family="monospace">1042  |  Acme Corp  |  Hardware  |  2,450.00</text>
+  <text x="32" y="121" fill="#64748B" font-size="10" font-family="monospace">1043  |  Northstar  |  Software  |  1,190.00</text>
+</svg>

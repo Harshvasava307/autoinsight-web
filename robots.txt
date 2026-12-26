@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL below once your production domain is configured.
+# Sitemap: https://your-domain.vercel.app/sitemap.xml

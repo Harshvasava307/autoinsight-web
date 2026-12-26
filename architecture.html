@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Architecture | AutoInsight AI</title>
+    <meta
+      name="description"
+      content="Explore AutoInsight AI's six-layer desktop software architecture, verified Python stack, data flow, and module responsibilities."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Architecture | AutoInsight AI" />
+    <meta
+      property="og:description"
+      content="Explore AutoInsight AI's six-layer desktop software architecture, verified Python stack, data flow, and module responsibilities."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/config.js"></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand-link" aria-label="AutoInsight AI Home">
+          <img src="assets/icons/favicon.svg" alt="" width="32" height="32" />
+          <span>AutoInsight <span class="brand-ai">AI</span></span>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="features.html" class="nav-link">Features</a></li>
+            <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+            <li><a href="architecture.html" class="nav-link active" aria-current="page">Architecture</a></li>
+            <li><a href="documentation.html" class="nav-link">Documentation</a></li>
+            <li><a href="roadmap.html" class="nav-link">Roadmap</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="https://github.com/your-username/AutoInsightAI" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm desktop-github" data-github-link>GitHub</a>
+          <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+            <svg data-icon-open width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg data-icon-close width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="how-it-works.html" class="nav-link">How It Works</a>
+        <a href="architecture.html" class="nav-link active" aria-current="page">Architecture</a>
+        <a href="documentation.html" class="nav-link">Documentation</a>
+        <a href="roadmap.html" class="nav-link">Roadmap</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div style="margin-top: 12px;">
+          <a href="https://github.com/your-username/AutoInsightAI" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-md" style="width:100%;" data-github-link>View on GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">System Design</span>
+          <h1>Application Architecture</h1>
+          <p>
+            Validated directly against the AutoInsight AI v1.0.0 source repository. Select any
+            layer below to inspect its verified modules and responsibilities.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px;">
+            <div>
+              <h2 class="section-title" style="margin-bottom:6px;">Six-Layer Architecture Diagram</h2>
+              <p style="color:var(--text-muted);">Click a layer on the left to inspect its verified source modules and role.</p>
+            </div>
+            <span class="status-badge status-completed"><span class="status-dot" aria-hidden="true"></span>Verified v1.0.0</span>
+          </div>
+
+          <div id="architecture-diagram-root"></div>
+        </div>
+      </section>
+
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Verified Technology Stack</h2>
+            <p class="section-lead">
+              Confirmed libraries from <code>requirements.txt</code>, <code>requirements-dev.txt</code>, and source imports.
+            </p>
+          </div>
+
+          <div class="docs-table-wrap">
+            <table class="docs-table">
+              <thead>
+                <tr>
+                  <th>Technology</th>
+                  <th>Category</th>
+                  <th>Verified Role</th>
+                  <th>Source</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="font-weight:600;color:var(--text-primary);">Python 3.10+</td><td>Core Language</td><td>Primary runtime powering all core processing, analytical, ML, and desktop modules.</td><td><code>README.md</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">PySide6 (&gt;=6.7)</td><td>Desktop UI &amp; WebView</td><td>Native desktop windowing, Qt widgets, QThread workers, and QWebEngineView.</td><td><code>requirements.txt</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">pandas (&gt;=2.2) &amp; NumPy (&gt;=1.26)</td><td>Data Processing</td><td>In-memory tabular DataFrame operations, type optimization, and vectorized numeric math.</td><td><code>requirements.txt</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">SciPy (&gt;=1.13)</td><td>Statistical Computing</td><td>Correlation p-values, distribution metrics, and scientific numerical routines.</td><td><code>requirements.txt</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">scikit-learn (&gt;=1.5)</td><td>Machine Learning</td><td>ColumnTransformer preprocessing, regression, classification, clustering, and evaluation metrics.</td><td><code>requirements.txt</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">Plotly (&gt;=5.24)</td><td>Interactive Visualization</td><td>Offline HTML executive dashboards and customizable Chart Studio plots.</td><td><code>requirements.txt</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">ReportLab (&gt;=4.2)</td><td>PDF Reporting</td><td>Branded executive PDF report layout, KPI cards, tables, and vector charts.</td><td><code>requirements.txt</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">OpenPyXL (&gt;=3.1) &amp; xlrd (&gt;=2.0)</td><td>Excel I/O &amp; BI Workbooks</td><td>Multi-sheet Excel ingestion (.xlsx/.xls) and formatted multi-sheet BI report generation.</td><td><code>requirements.txt</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">SQLite (sqlite3)</td><td>Local Persistence</td><td>Backend project and analysis session history manager.</td><td><code>database/history.py</code></td></tr>
+                <tr><td style="font-weight:600;color:var(--text-primary);">pytest (&gt;=8.0) &amp; PyInstaller (&gt;=6.10)</td><td>Testing &amp; Packaging</td><td>Automated phase test suites and standalone Windows executable bundling.</td><td><code>requirements-dev.txt</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Architectural Deep Dive</h2>
+            <p class="section-lead">Design decisions behind local execution, separation of concerns, and future extensibility.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3 style="font-size:1.12rem;margin-bottom:10px;">Desktop Application Architecture</h3>
+              <p style="font-size:0.94rem;">AutoInsight AI runs locally as a PySide6 desktop GUI (<code>main.py</code> &rarr; <code>MainWindow</code>). Long-running workflows are delegated to <code>WorkflowWorker</code> inside a dedicated <code>QThread</code> so the interface remains responsive and supports progress bars and cancellation.</p>
+            </article>
+            <article class="card">
+              <h3 style="font-size:1.12rem;margin-bottom:10px;">Data Flow</h3>
+              <p style="font-size:0.94rem;">Loaded DataFrames flow sequentially from <code>core/data_loader.py</code> through memory optimization, schema &amp; relationship detection, <code>engines/analysis_engine.py</code>, optional <code>engines/ml_pipeline.py</code>, and <code>engines/insights_engine.py</code> before rendering in Dashboard, AI Insights, and Reports.</p>
+            </article>
+            <article class="card">
+              <h3 style="font-size:1.12rem;margin-bottom:10px;">Module Responsibilities</h3>
+              <p style="font-size:0.94rem;">Presentation logic lives in <code>app/</code>, domain-agnostic ingestion/profiling lives in <code>core/</code>, mathematical and ML computation lives in <code>engines/</code>, Plotly HTML builders live in <code>visualization/</code>, and ReportLab/OpenPyXL exporters live in <code>reporting/</code>.</p>
+            </article>
+            <article class="card">
+              <h3 style="font-size:1.12rem;margin-bottom:10px;">Data Handling &amp; Persistence</h3>
+              <p style="font-size:0.94rem;">All dataset processing stays in local RAM via pandas and NumPy. User preferences persist to <code>%APPDATA%\AutoInsightAI\config.json</code>, rotating logs write to <code>logs\autoinsight.log</code>, and <code>database/history.py</code> provides a SQLite <code>HistoryManager</code>.</p>
+            </article>
+            <article class="card">
+              <h3 style="font-size:1.12rem;margin-bottom:10px;">Extensibility</h3>
+              <p style="font-size:0.94rem;">Because analytical engines accept standard pandas DataFrames and return typed Python dataclasses (such as <code>AnalysisResult</code>, <code>WorkflowResult</code>, and <code>InsightBriefing</code>), new engines or export templates can be added and tested via pytest independently of the Qt UI.</p>
+            </article>
+            <article class="card">
+              <h3 style="font-size:1.12rem;margin-bottom:10px;">Future Development Possibilities (Proposed)</h3>
+              <p style="font-size:0.94rem;">Proposed additions not yet implemented include direct SQL database connectors, cross-name relational join planning across Excel sheets, interactive dataset cleaning controls in the GUI, and user-defined Python plugin hooks.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="brand-link" style="margin-bottom:12px;">
+              <img src="assets/icons/favicon.svg" alt="" width="28" height="28" />
+              <span>AutoInsight <span class="brand-ai">AI</span></span>
+            </a>
+            <p style="font-size:0.92rem;max-width:340px;margin-bottom:12px;">
+              A Python-based desktop application designed to simplify data analysis through automation, relational data support, and machine learning.
+            </p>
+            <p style="font-size:0.82rem;color:var(--text-muted);max-width:340px;">
+              Independent software project. Architecture validated against AutoInsight AI v1.0.0.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-heading">Platform</h3>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="how-it-works.html">How It Works</a></li>
+              <li><a href="architecture.html">Architecture</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Resources</h3>
+            <ul class="footer-list">
+              <li><a href="documentation.html">Documentation</a></li>
+              <li><a href="roadmap.html">Development Roadmap</a></li>
+              <li><a href="about.html">About Project</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Source &amp; Community</h3>
+            <ul class="footer-list">
+              <li><a href="https://github.com/your-username/AutoInsightAI" target="_blank" rel="noopener noreferrer" data-github-link>GitHub Repository</a></li>
+              <li><a href="https://github.com/your-username/AutoInsightAI/issues" target="_blank" rel="noopener noreferrer" data-contact-link>Issues &amp; Feedback</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; <span data-current-year>2026</span> AutoInsight AI · Independent Software Project (v1.0.0)</span>
+          <span>Built with Python, PySide6, pandas, Plotly &amp; scikit-learn</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

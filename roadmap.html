@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Development Roadmap | AutoInsight AI</title>
+    <meta
+      name="description"
+      content="Track completed milestones, in-progress integrations, planned capabilities, and future possibilities for AutoInsight AI."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Development Roadmap | AutoInsight AI" />
+    <meta
+      property="og:description"
+      content="Track completed milestones, in-progress integrations, planned capabilities, and future possibilities for AutoInsight AI."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/config.js"></script>
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand-link" aria-label="AutoInsight AI Home">
+          <img src="assets/icons/favicon.svg" alt="" width="32" height="32" />
+          <span>AutoInsight <span class="brand-ai">AI</span></span>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="features.html" class="nav-link">Features</a></li>
+            <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+            <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+            <li><a href="documentation.html" class="nav-link">Documentation</a></li>
+            <li><a href="roadmap.html" class="nav-link active" aria-current="page">Roadmap</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="https://github.com/your-username/AutoInsightAI" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm desktop-github" data-github-link>GitHub</a>
+          <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+            <svg data-icon-open width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg data-icon-close width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="how-it-works.html" class="nav-link">How It Works</a>
+        <a href="architecture.html" class="nav-link">Architecture</a>
+        <a href="documentation.html" class="nav-link">Documentation</a>
+        <a href="roadmap.html" class="nav-link active" aria-current="page">Roadmap</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div style="margin-top: 12px;">
+          <a href="https://github.com/your-username/AutoInsightAI" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-md" style="width:100%;" data-github-link>View on GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Project Timeline</span>
+          <h1>Development Roadmap</h1>
+          <p>
+            A data-driven timeline sourced from <code>js/config.js</code> and verified against
+            AutoInsight AI&apos;s implemented phases (Stages 1–8) and documented future work.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div id="roadmap-progress-summary" class="card" style="margin-bottom:36px;"></div>
+          <div id="roadmap-filter-pills" class="filter-pills" role="group" aria-label="Filter roadmap stages by status"></div>
+          <div id="roadmap-timeline-root" class="timeline"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="brand-link" style="margin-bottom:12px;">
+              <img src="assets/icons/favicon.svg" alt="" width="28" height="28" />
+              <span>AutoInsight <span class="brand-ai">AI</span></span>
+            </a>
+            <p style="font-size:0.92rem;max-width:340px;margin-bottom:12px;">
+              A Python-based desktop application designed to simplify data analysis through automation, relational data support, and machine learning.
+            </p>
+            <p style="font-size:0.82rem;color:var(--text-muted);max-width:340px;">
+              Independent software project. Roadmap status is editable centrally in <code>js/config.js</code>.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-heading">Platform</h3>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="how-it-works.html">How It Works</a></li>
+              <li><a href="architecture.html">Architecture</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Resources</h3>
+            <ul class="footer-list">
+              <li><a href="documentation.html">Documentation</a></li>
+              <li><a href="roadmap.html">Development Roadmap</a></li>
+              <li><a href="about.html">About Project</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Source &amp; Community</h3>
+            <ul class="footer-list">
+              <li><a href="https://github.com/your-username/AutoInsightAI" target="_blank" rel="noopener noreferrer" data-github-link>GitHub Repository</a></li>
+              <li><a href="https://github.com/your-username/AutoInsightAI/issues" target="_blank" rel="noopener noreferrer" data-contact-link>Issues &amp; Feedback</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; <span data-current-year>2026</span> AutoInsight AI · Independent Software Project (v1.0.0)</span>
+          <span>Built with Python, PySide6, pandas, Plotly &amp; scikit-learn</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

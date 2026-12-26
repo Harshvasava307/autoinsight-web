@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://your-domain.vercel.app with your actual Vercel or custom domain before publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-domain.vercel.app/index.html</loc></url>
+  <url><loc>https://your-domain.vercel.app/features.html</loc></url>
+  <url><loc>https://your-domain.vercel.app/how-it-works.html</loc></url>
+  <url><loc>https://your-domain.vercel.app/architecture.html</loc></url>
+  <url><loc>https://your-domain.vercel.app/documentation.html</loc></url>
+  <url><loc>https://your-domain.vercel.app/roadmap.html</loc></url>
+  <url><loc>https://your-domain.vercel.app/about.html</loc></url>
+</urlset>
