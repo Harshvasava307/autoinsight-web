@@ -11,9 +11,9 @@ window.AUTOINSIGHT_CONFIG = {
     description:
       'AutoInsight AI is a Python-based desktop application designed to automate data understanding, statistical analysis, interactive visualization, machine learning, and reporting.',
     // Replace placeholder URLs with your real repository before publishing.
-    githubUrl: 'https://github.com/Harshvasava307/autoinsight-web',
+    githubUrl: 'https://github.com/Harshvasava307/autoinsightai',
     isGithubPlaceholder: false,
-    contactUrl: 'https://github.com/Harshvasava307/autoinsight-web/issues',
+    contactUrl: 'https://github.com/Harshvasava307/autoinsightai/issues',
     isContactPlaceholder: false,
     documentationUrl: 'documentation.html',
     canonicalBaseUrl: '',
@@ -683,15 +683,15 @@ window.AUTOINSIGHT_CONFIG = {
       blocks: [
         {
           type: 'p',
-          text: 'Clone or download the AutoInsight AI repository (replace the placeholder below once your GitHub remote is configured) and install the dependencies.',
+          text: 'Clone or download the AutoInsight AI repository and install the dependencies.',
         },
         {
           type: 'code',
           language: 'powershell',
           label: 'Windows Source Installation',
-          code: `# 1. Clone the repository (replace placeholder with your repository URL)
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd AutoInsightAI
+          code: `# 1. Clone the repository
+git clone https://github.com/Harshvasava307/autoinsightai.git
+cd autoinsightai
 
 # 2. Create and activate a virtual environment
 python -m venv .venv
