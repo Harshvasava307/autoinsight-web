@@ -11,10 +11,10 @@ window.AUTOINSIGHT_CONFIG = {
     description:
       'AutoInsight AI is a Python-based desktop application designed to automate data understanding, statistical analysis, interactive visualization, machine learning, and reporting.',
     // Replace placeholder URLs with your real repository before publishing.
-    githubUrl: 'https://github.com/your-username/AutoInsightAI',
-    isGithubPlaceholder: true,
-    contactUrl: 'https://github.com/your-username/AutoInsightAI/issues',
-    isContactPlaceholder: true,
+    githubUrl: 'https://github.com/Harshvasava307/autoinsight-web',
+    isGithubPlaceholder: false,
+    contactUrl: 'https://github.com/Harshvasava307/autoinsight-web/issues',
+    isContactPlaceholder: false,
     documentationUrl: 'documentation.html',
     canonicalBaseUrl: '',
   },
